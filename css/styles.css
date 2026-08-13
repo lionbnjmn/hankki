@@ -148,17 +148,20 @@ h1, h2, h3, h4, p { margin: 0; }
   transition: background .15s ease, color .15s ease;
 }
 .nav__links a:hover { background: var(--purple-3); color: var(--purple-h); }
+.nav__links a.nav__cta { color: #fff; }
+.nav__links a.nav__cta:hover { background: var(--purple-h); color: #fff; }
 .nav__cta {
   margin-left: 6px;
 }
 .nav__toggle {
   display: none;
+  flex-direction: column;
   border: 1px solid var(--line);
   background: #fff;
   border-radius: var(--r-md);
   padding: 8px 10px;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 .nav__toggle span {
   display: block;
@@ -167,7 +170,6 @@ h1, h2, h3, h4, p { margin: 0; }
   background: var(--ink);
   border-radius: 2px;
 }
-.nav__toggle span + span { margin-top: 4px; }
 
 /* -------- buttons -------- */
 
@@ -391,15 +393,19 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .about__grid {
   display: grid;
-  grid-template-columns: 1.1fr .9fr;
+  grid-template-columns: minmax(0, 720px);
+  justify-content: center;
   gap: 56px;
   align-items: start;
+  text-align: center;
 }
+.about .section-head { align-items: center; text-align: center; margin-left: auto; margin-right: auto; }
 .about p {
   color: var(--ink-2);
   font-size: 17px;
   line-height: 1.65;
-  margin-bottom: 18px;
+  margin: 0 auto 18px;
+  max-width: 62ch;
 }
 .about p:last-of-type { margin-bottom: 0; }
 .about__aside {
@@ -611,8 +617,27 @@ h1, h2, h3, h4, p { margin: 0; }
 @media (max-width: 720px) {
   .section { padding: 72px 0; }
   .hero { padding: 72px 0 64px; }
-  .cards { grid-template-columns: 1fr; }
   .contact__panel { padding: 48px 24px; }
+
+  /* Product tiles → horizontal snap-scroll, centered, bleeding past the wrap padding */
+  .cards {
+    display: flex;
+    grid-template-columns: none;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin: 0 calc(var(--pad) * -1);
+    padding-block: 4px 20px;
+    padding-inline: max(11%, calc((100vw - 340px) / 2));
+  }
+  .cards::-webkit-scrollbar { display: none; }
+  .card {
+    flex: 0 0 78%;
+    max-width: 340px;
+    scroll-snap-align: center;
+  }
 
   .nav__toggle { display: inline-flex; }
   .nav__links {
