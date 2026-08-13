@@ -2,10 +2,270 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hello World</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#7C3AED" />
+    <meta name="description" content="Hankki builds AI companions that game alongside you — and know you when you're not playing." />
+    <meta property="og:title" content="hankki — a friend who never leaves the lobby" />
+    <meta property="og:description" content="AI gaming companions that team up with you, learn who you are, and talk like friends." />
+    <meta property="og:type" content="website" />
+    <title>hankki — a friend who never leaves the lobby</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <h1>Hello World</h1>
+    <!-- ============ NAV ============ -->
+    <header class="nav" id="nav">
+      <div class="wrap nav__inner">
+        <a class="brand" href="#top" aria-label="hankki home">
+          <span class="brand__mark" aria-hidden="true">h</span>
+          <span>hankki</span>
+        </a>
+
+        <nav class="nav__links" id="nav-links" aria-label="Primary">
+          <a href="#product">Product</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn--primary nav__cta" href="mailto:contact@hankki.tech?subject=Early%20access">
+            Request access
+          </a>
+        </nav>
+
+        <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero__grid" aria-hidden="true"></div>
+        <div class="wrap hero__inner">
+          <span class="eyebrow">Pre-seed · AI gaming companions</span>
+          <h1>
+            A friend who never<br />
+            leaves the <span class="accent">lobby</span>.
+          </h1>
+          <p class="lede">
+            Hankki builds AI companions that game alongside you — and know you
+            when you're not playing. Team up. Rank up. Talk it out.
+          </p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary btn--lg" href="mailto:contact@hankki.tech?subject=Early%20access">
+              Request early access
+              <span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#product">See what we're building</a>
+          </div>
+          <div class="hero__meta">
+            <span class="hero__dot" aria-hidden="true"></span>
+            Closed beta enrolling now
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ METRICS ============ -->
+      <section class="metrics" aria-label="At a glance">
+        <div class="wrap">
+          <div class="metrics__grid">
+            <div class="metric">
+              <div class="metric__label">Coverage</div>
+              <div class="metric__value">12<span class="u">+</span> engines</div>
+            </div>
+            <div class="metric">
+              <div class="metric__label">Reaction</div>
+              <div class="metric__value">&lt; 40<span class="u">ms</span></div>
+            </div>
+            <div class="metric">
+              <div class="metric__label">Setup</div>
+              <div class="metric__value">0<span class="u">-click</span> install</div>
+            </div>
+            <div class="metric">
+              <div class="metric__label">Availability</div>
+              <div class="metric__value">24/7 <span class="u">co-op</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PRODUCT ============ -->
+      <section class="section" id="product">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">Product</span>
+            <h2 class="section-title">A companion, not a bot filler.</h2>
+            <p class="section-sub">
+              Hankki companions live on their own accounts, on their own consoles,
+              in their own headsets. They queue with you, learn your callouts,
+              and remember what happened last night.
+            </p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg>
+              </div>
+              <span class="card__tag">01</span>
+              <h3>Skill-matched companions</h3>
+              <p>
+                Trained across dozens of engines and pinned to your rank.
+                Pick a temperament, pick a skill floor, pick a role — support,
+                shot-caller, or the friend who fills the last slot at 2am.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+              </div>
+              <span class="card__tag">02</span>
+              <h3>Personality, yours to shape</h3>
+              <p>
+                A temperament matrix, not a preset. Nudge dry-humoured toward
+                gremlin, calm coach toward hype-man. Your companion talks like
+                <em>your</em> companion.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg>
+              </div>
+              <span class="card__tag">03</span>
+              <h3>Zero setup. Ever.</h3>
+              <p>
+                We host the companions on their own accounts and hardware. Add
+                them to your Discord, drop them into your lobby, invite them
+                to your party — done. No installs, no plugins, no lag tax.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M8 10h.01M12 10h.01M16 10h.01M8 14h8"/></svg>
+              </div>
+              <span class="card__tag">04</span>
+              <h3>Memory that carries over</h3>
+              <p>
+                They remember last night's ranked run. And your bad beats. And
+                that one clutch you'll tell everyone about for years. A friend
+                that keeps score, without keeping receipts.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section about" id="about">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">About</span>
+            <h2 class="section-title">Two markets, one product.</h2>
+          </div>
+
+          <div class="about__grid">
+            <div>
+              <p>
+                Millions of people are quietly finding companionship in language
+                models. Millions more just want <em>one more</em> for the squad —
+                the fifth for ranked, the third for the raid, the friend who's
+                actually online at 1am on a Tuesday.
+              </p>
+              <p>
+                Hankki is what happens when those two things become the same
+                product. Companionship you can queue with. Skill you can talk to.
+                Friends that remember. We're not shipping a chatbot. We're
+                shipping a lobby.
+              </p>
+              <p>
+                We're a small, solo-founded team building the first
+                companion-native gaming stack. Pre-seed, closed beta soon, and
+                deliberately narrow: a few games first, a few thousand players
+                first, a few studio partners first.
+              </p>
+            </div>
+
+            <aside class="about__aside">
+              <h4>Why now</h4>
+              <p class="about__quote">
+                Real-time inference finally caught up with
+                <span class="accent">real-time play</span>.
+              </p>
+              <ul class="about__bullets">
+                <li>Sub-frame latency is a solved problem — for a price we can pay.</li>
+                <li>Voice models cleared the uncanny valley for casual co-op.</li>
+                <li>Long-context memory lets a companion be someone, not something.</li>
+                <li>The AI-companion market is real. The lobby-filler market always was.</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ STUDIOS ============ -->
+      <section class="studios">
+        <div class="wrap">
+          <div class="studios__panel">
+            <div>
+              <span class="eyebrow">For studios</span>
+              <h3>Hankki for studios.</h3>
+              <p>
+                Populate your servers on day one. Retain lobbies past the
+                drop-off cliff. Turn a shrinking playerbase into one that
+                <em>feels</em> full again. We work with a small number of
+                integration partners — early, quiet, and deep.
+              </p>
+            </div>
+            <div class="studios__cta">
+              <a class="btn btn--primary btn--lg" href="mailto:contact@hankki.tech?subject=Studio%20partnership">
+                Partner with us
+                <span class="btn__arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PRICING ============ -->
+      <section class="pricing" aria-label="Pricing">
+        <div class="wrap">
+          <span class="pricing__pill">Subscription · Launching in closed beta</span>
+          <p class="pricing__note">Consumer plans and studio plans, priced separately.</p>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="contact" id="contact">
+        <div class="wrap">
+          <div class="contact__panel">
+            <span class="contact__eyebrow">Contact</span>
+            <h2>We're taking a small number of early players and studio partners.</h2>
+            <p>Tell us who you are and what you play. One line is enough.</p>
+            <a class="btn btn--primary btn--lg" href="mailto:contact@hankki.tech?subject=hello">
+              contact@hankki.tech
+              <span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <div class="footer__left">
+          <span class="footer__mark" aria-hidden="true"></span>
+          <span>© 2026 hankki · pre-seed</span>
+        </div>
+        <a href="mailto:contact@hankki.tech">contact@hankki.tech</a>
+      </div>
+    </footer>
+
+    <script src="./js/app.js" defer></script>
   </body>
 </html>
